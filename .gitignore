@@ -1,0 +1,16 @@
+# Bỏ qua môi trường ảo
+.venv_FaceID/
+venv/
+env/
+
+# Bỏ qua file rác Python
+__pycache__/
+*.pyc
+
+# Bỏ qua dữ liệu ảnh và database
+faces/
+face_db.npz
+
+# Bỏ qua các file hệ thống (nếu dùng Mac/Windows)
+.DS_Store
+Thumbs.db
